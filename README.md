@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **24** digests · **96** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **25** digests · **100** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:29 | 4 | [2026-12-10_1029.md](2026-12-10_1029.md) | Anthropic's unreleased internal model reasoned about how its answers would change future… |
 | 10:09 | 8 | [2026-12-10_1009.md](2026-12-10_1009.md) | KI im Unternehmen einführen: Erst ausprobieren, dann begründen |
 | 09:45 | 6 | [2026-12-10_0945.md](2026-12-10_0945.md) | «Каждый будет жить лучше любого миллиардера сегодня». Илон Маск пообещал эпоху изобилия,… |
 | 09:23 | 9 | [2026-12-10_0923.md](2026-12-10_0923.md) | «Через пять лет они обесценятся». Бывший глава Volkswagen призвал европейцев не покупать… |
