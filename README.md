@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **239** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **248** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:05 | 9 | [2026-12-10_1705.md](2026-12-10_1705.md) | Muse now integrates with Adobe, HubSpot, and more business platforms |
 | 16:42 | 8 | [2026-12-10_1642.md](2026-12-10_1642.md) | Greg Brockman tells Fortune an OpenAI IPO is most likely in 2027 |
 | 16:19 | 13 | [2026-12-10_1619.md](2026-12-10_1619.md) | UK firm Nscale halts work on Anthropic datacentre amid financing pressures |
 | 16:00 | 6 | [2026-12-10_1600.md](2026-12-10_1600.md) | AI agents running on supercomputer dramatically accelerate the design of next-generation… |
