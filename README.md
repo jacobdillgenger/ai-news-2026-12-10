@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **43** digests · **254** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **44** digests · **269** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:50 | 15 | [2026-12-10_1750.md](2026-12-10_1750.md) | Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes agai… |
 | 17:23 | 6 | [2026-12-10_1723.md](2026-12-10_1723.md) | Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems |
 | 17:05 | 9 | [2026-12-10_1705.md](2026-12-10_1705.md) | Muse now integrates with Adobe, HubSpot, and more business platforms |
 | 16:42 | 8 | [2026-12-10_1642.md](2026-12-10_1642.md) | Greg Brockman tells Fortune an OpenAI IPO is most likely in 2027 |
