@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **57** digests · **399** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **58** digests · **403** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:14 | 4 | [2026-12-10_2314.md](2026-12-10_2314.md) | The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude |
 | 22:50 | 5 | [2026-12-10_2250.md](2026-12-10_2250.md) | В Европе начали выдавливать независимые DNS-сервисы: Cloudflare отключит DNS 1.1.1.1 в Бе… |
 | 22:32 | 6 | [2026-12-10_2232.md](2026-12-10_2232.md) | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smugg… |
 | 22:16 | 9 | [2026-12-10_2216.md](2026-12-10_2216.md) | Google engineer resigns over ‘reckless pace of AI development’ |
