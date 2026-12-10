@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **37** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:39 | 2 | [2026-12-10_0539.md](2026-12-10_0539.md) | Democrats Signal Intent to Create Powerful, Bipartisan AI Committee |
 | 05:21 | 3 | [2026-12-10_0521.md](2026-12-10_0521.md) | Google to Deploy its First Commercial Quantum Computer at MIT |
 | 04:53 | 1 | [2026-12-10_0453.md](2026-12-10_0453.md) | AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear |
 | 04:27 | 1 | [2026-12-10_0427.md](2026-12-10_0427.md) | США хотят запретить Китаю не только покупать оборудование для выпуска чипов, но и ремонти… |
