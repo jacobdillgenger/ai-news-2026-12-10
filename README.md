@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **49** digests · **336** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **50** digests · **345** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:20 | 9 | [2026-12-10_2020.md](2026-12-10_2020.md) | Time names Anthropic CEO Dario Amodei as Person of the Year |
 | 19:58 | 10 | [2026-12-10_1958.md](2026-12-10_1958.md) | TIME's Person of the Year Is a Piracy Kingpin |
 | 19:30 | 12 | [2026-12-10_1930.md](2026-12-10_1930.md) | Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App |
 | 19:08 | 15 | [2026-12-10_1908.md](2026-12-10_1908.md) | Google Cloud Brings Governed Looker Workflows to Antigravity |
