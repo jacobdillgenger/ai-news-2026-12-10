@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **314** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **326** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:30 | 12 | [2026-12-10_1930.md](2026-12-10_1930.md) | Edits Plus: Meta startet Bezahlabo für seine Videobearbeitungs-App |
 | 19:08 | 15 | [2026-12-10_1908.md](2026-12-10_1908.md) | Google Cloud Brings Governed Looker Workflows to Antigravity |
 | 18:48 | 15 | [2026-12-10_1848.md](2026-12-10_1848.md) | Databricks Brings Genie Code CLI to General Availability |
 | 18:19 | 15 | [2026-12-10_1819.md](2026-12-10_1819.md) | DeepSeek готовится к IPO в следующем квартале и нацелилась на оценку в $250 млрд |
