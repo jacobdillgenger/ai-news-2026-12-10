@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **32** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:06 | 2 | [2026-12-10_0406.md](2026-12-10_0406.md) | Китайский конкурент Boeing 737 MAX и Airbus A320neo стал хитом: COMAC получила 210 заказо… |
 | 03:50 | 2 | [2026-12-10_0350.md](2026-12-10_0350.md) | Magic Shifts From Frontier Models to AI Alignment Research |
 | 03:25 | 2 | [2026-12-10_0325.md](2026-12-10_0325.md) | AI attacks targeted at least 17 US states’ unemployment systems |
 | 02:37 | 2 | [2026-12-10_0237.md](2026-12-10_0237.md) | Vibe coding startup Hercules raises $41M in funding |
