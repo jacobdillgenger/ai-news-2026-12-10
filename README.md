@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **46** digests · **299** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **47** digests · **314** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:08 | 15 | [2026-12-10_1908.md](2026-12-10_1908.md) | Google Cloud Brings Governed Looker Workflows to Antigravity |
 | 18:48 | 15 | [2026-12-10_1848.md](2026-12-10_1848.md) | Databricks Brings Genie Code CLI to General Availability |
 | 18:19 | 15 | [2026-12-10_1819.md](2026-12-10_1819.md) | DeepSeek готовится к IPO в следующем квартале и нацелилась на оценку в $250 млрд |
 | 17:50 | 15 | [2026-12-10_1750.md](2026-12-10_1750.md) | Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes agai… |
