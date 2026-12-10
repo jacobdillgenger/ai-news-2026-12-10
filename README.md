@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **3** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **4** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:12 | 3 | [2026-12-10_0112.md](2026-12-10_0112.md) | Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge |
 | 00:49 | 3 | [2026-12-10_0049.md](2026-12-10_0049.md) | Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model |
 | 00:25 | 7 | [2026-12-10_0025.md](2026-12-10_0025.md) | Китайский термоядерный реактор удерживал плазму, разогретую до 10 млн градусов, в течение… |
 | 00:00 | 6 | [2026-12-10_0000.md](2026-12-10_0000.md) | NVIDIA Cuts CEO Salary and Grants Four Executives Retention RSUs |
