@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **388** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **394** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:32 | 6 | [2026-12-10_2232.md](2026-12-10_2232.md) | Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smugg… |
 | 22:16 | 9 | [2026-12-10_2216.md](2026-12-10_2216.md) | Google engineer resigns over ‘reckless pace of AI development’ |
 | 21:49 | 6 | [2026-12-10_2149.md](2026-12-10_2149.md) | Apple готовит по две версии iPhone 20 Pro и iPhone 20 Pro Max — с полностью безрамочным э… |
 | 21:28 | 11 | [2026-12-10_2128.md](2026-12-10_2128.md) | Amazon Plans Mobile AI Devices with a More Proactive Alexa |
