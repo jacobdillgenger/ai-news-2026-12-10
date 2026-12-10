@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **39** digests · **218** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **40** digests · **231** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:19 | 13 | [2026-12-10_1619.md](2026-12-10_1619.md) | UK firm Nscale halts work on Anthropic datacentre amid financing pressures |
 | 16:00 | 6 | [2026-12-10_1600.md](2026-12-10_1600.md) | AI agents running on supercomputer dramatically accelerate the design of next-generation… |
 | 15:43 | 9 | [2026-12-10_1543.md](2026-12-10_1543.md) | AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species |
 | 15:25 | 15 | [2026-12-10_1525.md](2026-12-10_1525.md) | $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented… |
