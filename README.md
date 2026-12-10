@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **30** digests · **134** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **31** digests · **144** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:07 | 10 | [2026-12-10_1307.md](2026-12-10_1307.md) | AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring… |
 | 12:38 | 6 | [2026-12-10_1238.md](2026-12-10_1238.md) | Глава FCC пообещал одобрить новые проекты космических дата-центров после разрешения Space… |
 | 12:14 | 6 | [2026-12-10_1214.md](2026-12-10_1214.md) | Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance |
 | 11:54 | 5 | [2026-12-10_1154.md](2026-12-10_1154.md) | Language AI After Translation: What Enterprises Will Ask of It Next |
