@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **379** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **388** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:16 | 9 | [2026-12-10_2216.md](2026-12-10_2216.md) | Google engineer resigns over ‘reckless pace of AI development’ |
 | 21:49 | 6 | [2026-12-10_2149.md](2026-12-10_2149.md) | Apple готовит по две версии iPhone 20 Pro и iPhone 20 Pro Max — с полностью безрамочным э… |
 | 21:28 | 11 | [2026-12-10_2128.md](2026-12-10_2128.md) | Amazon Plans Mobile AI Devices with a More Proactive Alexa |
 | 21:05 | 12 | [2026-12-10_2105.md](2026-12-10_2105.md) | Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und C… |
