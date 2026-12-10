@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **34** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **37** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:21 | 3 | [2026-12-10_0521.md](2026-12-10_0521.md) | Google to Deploy its First Commercial Quantum Computer at MIT |
 | 04:53 | 1 | [2026-12-10_0453.md](2026-12-10_0453.md) | AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear |
 | 04:27 | 1 | [2026-12-10_0427.md](2026-12-10_0427.md) | США хотят запретить Китаю не только покупать оборудование для выпуска чипов, но и ремонти… |
 | 04:06 | 2 | [2026-12-10_0406.md](2026-12-10_0406.md) | Китайский конкурент Boeing 737 MAX и Airbus A320neo стал хитом: COMAC получила 210 заказо… |
