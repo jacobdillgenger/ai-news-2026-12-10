@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **82** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **88** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:45 | 6 | [2026-12-10_0945.md](2026-12-10_0945.md) | «Каждый будет жить лучше любого миллиардера сегодня». Илон Маск пообещал эпоху изобилия,… |
 | 09:23 | 9 | [2026-12-10_0923.md](2026-12-10_0923.md) | «Через пять лет они обесценятся». Бывший глава Volkswagen призвал европейцев не покупать… |
 | 08:56 | 5 | [2026-12-10_0856.md](2026-12-10_0856.md) | Впервые в истории в телевизорах Samsung начнут устанавливать SoC из Поднебесной |
 | 08:30 | 7 | [2026-12-10_0830.md](2026-12-10_0830.md) | Недорогие китайские ИИ-модели стали реальной угрозой для бизнеса OpenAI и Anthropic |
