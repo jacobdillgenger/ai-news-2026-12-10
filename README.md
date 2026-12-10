@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **158** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **162** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 14:16 | 4 | [2026-12-10_1416.md](2026-12-10_1416.md) | UiPath signs agreement with Dubai Health to automate claim denials |
 | 13:50 | 3 | [2026-12-10_1350.md](2026-12-10_1350.md) | How a Swiss startup turned 50,000 neural networks into training data for a single AI model |
 | 13:31 | 11 | [2026-12-10_1331.md](2026-12-10_1331.md) | Schweizer Start-up macht Modellgewichte zur Modalität und trainiert erstes "Foundation Mo… |
 | 13:07 | 10 | [2026-12-10_1307.md](2026-12-10_1307.md) | AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring… |
