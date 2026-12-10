@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **44** digests · **269** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **45** digests · **284** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:19 | 15 | [2026-12-10_1819.md](2026-12-10_1819.md) | DeepSeek готовится к IPO в следующем квартале и нацелилась на оценку в $250 млрд |
 | 17:50 | 15 | [2026-12-10_1750.md](2026-12-10_1750.md) | Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes agai… |
 | 17:23 | 6 | [2026-12-10_1723.md](2026-12-10_1723.md) | Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems |
 | 17:05 | 9 | [2026-12-10_1705.md](2026-12-10_1705.md) | Muse now integrates with Adobe, HubSpot, and more business platforms |
