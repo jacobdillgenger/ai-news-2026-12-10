@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **52** digests · **362** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **53** digests · **373** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:28 | 11 | [2026-12-10_2128.md](2026-12-10_2128.md) | Amazon Plans Mobile AI Devices with a More Proactive Alexa |
 | 21:05 | 12 | [2026-12-10_2105.md](2026-12-10_2105.md) | Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und C… |
 | 20:39 | 5 | [2026-12-10_2039.md](2026-12-10_2039.md) | Black Forest Labs releases Flung 8B, its first language model built with its Flux image-g… |
 | 20:20 | 9 | [2026-12-10_2020.md](2026-12-10_2020.md) | Time names Anthropic CEO Dario Amodei as Person of the Year |
