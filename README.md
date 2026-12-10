@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **28** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **30** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 03:50 | 2 | [2026-12-10_0350.md](2026-12-10_0350.md) | Magic Shifts From Frontier Models to AI Alignment Research |
 | 03:25 | 2 | [2026-12-10_0325.md](2026-12-10_0325.md) | AI attacks targeted at least 17 US states’ unemployment systems |
 | 02:37 | 2 | [2026-12-10_0237.md](2026-12-10_0237.md) | Vibe coding startup Hercules raises $41M in funding |
 | 02:21 | 2 | [2026-12-10_0221.md](2026-12-10_0221.md) | Inside Production AI Agents: State, Control Loops, and Runtime Architecture |
