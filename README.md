@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **43** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:23 | 4 | [2026-12-10_0623.md](2026-12-10_0623.md) | Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms |
 | 05:39 | 2 | [2026-12-10_0539.md](2026-12-10_0539.md) | Democrats Signal Intent to Create Powerful, Bipartisan AI Committee |
 | 05:21 | 3 | [2026-12-10_0521.md](2026-12-10_0521.md) | Google to Deploy its First Commercial Quantum Computer at MIT |
 | 04:53 | 1 | [2026-12-10_0453.md](2026-12-10_0453.md) | AP Found Nine State Unemployment Sites Offline; Attack Ties Were Unclear |
