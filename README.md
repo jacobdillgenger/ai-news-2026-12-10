@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **38** digests · **212** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **39** digests · **218** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 16:00 | 6 | [2026-12-10_1600.md](2026-12-10_1600.md) | AI agents running on supercomputer dramatically accelerate the design of next-generation… |
 | 15:43 | 9 | [2026-12-10_1543.md](2026-12-10_1543.md) | AlphaFold Kinome Predicts Kinase–Substrate Links in Six Species |
 | 15:25 | 15 | [2026-12-10_1525.md](2026-12-10_1525.md) | $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented… |
 | 15:06 | 15 | [2026-12-10_1506.md](2026-12-10_1506.md) | Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache |
