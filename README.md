@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **26** digests · **108** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **27** digests · **117** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:24 | 9 | [2026-12-10_1124.md](2026-12-10_1124.md) | Accelerated Review Could Enable DeepSeek’s Mid-2027 STAR Market Debut |
 | 10:59 | 8 | [2026-12-10_1059.md](2026-12-10_1059.md) | Tether AI Research Releases Two Speech Models for Phones and GPUs |
 | 10:29 | 4 | [2026-12-10_1029.md](2026-12-10_1029.md) | Anthropic's unreleased internal model reasoned about how its answers would change future… |
 | 10:09 | 8 | [2026-12-10_1009.md](2026-12-10_1009.md) | KI im Unternehmen einführen: Erst ausprobieren, dann begründen |
