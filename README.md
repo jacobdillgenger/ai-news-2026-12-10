@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **58** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **61** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:04 | 3 | [2026-12-10_0804.md](2026-12-10_0804.md) | Квартирные вопросы решит ИИ: Яндекс запустил платформу домашних сервисов |
 | 07:37 | 6 | [2026-12-10_0737.md](2026-12-10_0737.md) | Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth |
 | 07:12 | 8 | [2026-12-10_0712.md](2026-12-10_0712.md) | Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen… |
 | 06:44 | 1 | [2026-12-10_0644.md](2026-12-10_0644.md) | Le transformer antifraude de Mollie bat un LightGBM qui voyait les mêmes paiements |
