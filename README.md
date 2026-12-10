@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **44** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **52** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:12 | 8 | [2026-12-10_0712.md](2026-12-10_0712.md) | Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen… |
 | 06:44 | 1 | [2026-12-10_0644.md](2026-12-10_0644.md) | Le transformer antifraude de Mollie bat un LightGBM qui voyait les mêmes paiements |
 | 06:23 | 4 | [2026-12-10_0623.md](2026-12-10_0623.md) | Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms |
 | 05:39 | 2 | [2026-12-10_0539.md](2026-12-10_0539.md) | Democrats Signal Intent to Create Powerful, Bipartisan AI Committee |
