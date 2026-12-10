@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **35** digests · **173** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **36** digests · **188** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:06 | 15 | [2026-12-10_1506.md](2026-12-10_1506.md) | Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache |
 | 14:41 | 11 | [2026-12-10_1441.md](2026-12-10_1441.md) | AI startup HarmonEyes debuts new age verification tool that works by tracking eye movemen… |
 | 14:16 | 4 | [2026-12-10_1416.md](2026-12-10_1416.md) | UiPath signs agreement with Dubai Health to automate claim denials |
 | 13:50 | 3 | [2026-12-10_1350.md](2026-12-10_1350.md) | How a Swiss startup turned 50,000 neural networks into training data for a single AI model |
