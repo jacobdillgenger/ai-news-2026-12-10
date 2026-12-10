@@ -1,10 +1,11 @@
 # AI News · 10 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **24** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **26** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:37 | 2 | [2026-12-10_0237.md](2026-12-10_0237.md) | Vibe coding startup Hercules raises $41M in funding |
 | 02:21 | 2 | [2026-12-10_0221.md](2026-12-10_0221.md) | Inside Production AI Agents: State, Control Loops, and Runtime Architecture |
 | 01:40 | 3 | [2026-12-10_0140.md](2026-12-10_0140.md) | Nvidia just issued a slew of new warnings about problems with its business |
 | 01:12 | 3 | [2026-12-10_0112.md](2026-12-10_0112.md) | Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge |
